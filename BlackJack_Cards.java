@@ -1,6 +1,3 @@
-import java.util.ArrayList;
-import java.util.List;
-
 public class BlackJack_Cards {
 	private String suit;
 	private String rank;
@@ -23,7 +20,11 @@ public class BlackJack_Cards {
 	public int getValue() {
 		return value;
 	}
+	
+	@Override
+    public String toString() {
+        return rank + " of " + suit;
+    }
+	
 
-	
-	
 }
