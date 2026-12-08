@@ -1,5 +1,6 @@
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Scanner;
 
 public class BlackJack_Hand {
 	private List<BlackJack_Cards> cards = new ArrayList<>();
@@ -27,4 +28,10 @@ public class BlackJack_Hand {
 	
 	    return total;
 	}
+
+	@Override
+	public String toString() {
+		return cards.toString();
+	}
+	
 }
