@@ -1,9 +1,9 @@
 public class Main {
 	public static void main(String[] args) {
 		BlackJack_Deck deck = new BlackJack_Deck();
-		for (int i = 0; i < 52; i++) {
-		    BlackJack_Cards c = deck.dealCard();
-		    System.out.println(c);
-		}
+		BlackJack_Hand hand = new BlackJack_Hand();
+		hand.addCard(new BlackJack_Cards("Spades", "Ace", 11));
+		hand.addCard(new BlackJack_Cards("Hearts", "King", 10));
+		System.out.println(hand.getTotal());
     }
 }
