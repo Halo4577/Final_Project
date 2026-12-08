@@ -26,5 +26,4 @@ public class BlackJack_Cards {
         return rank + " of " + suit;
     }
 	
-
 }
