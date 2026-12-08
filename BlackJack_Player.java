@@ -22,5 +22,9 @@ public class BlackJack_Player {
     public String getName() {
         return name;
     }
-
+    public void dealerTurn(BlackJack_Deck deck) {
+    	while(hand.getTotal() < 17) {
+    		hit(deck);
+    	}
+    }
 }
