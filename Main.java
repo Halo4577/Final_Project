@@ -1,3 +1,8 @@
+/*
+ * Name : Hector-Roman Gutierrez
+ * Date:12/9/26
+ * Desc: This is the Main program that runs the BlackJack Game
+ */
 import java.util.Scanner;
 
 public class Main {
@@ -6,7 +11,8 @@ public class Main {
 	        BlackJack_Deck deck = new BlackJack_Deck();
 	        BlackJack_Player player = new BlackJack_Player("Player");
 	        BlackJack_Player dealer = new BlackJack_Player("Dealer");
-
+	        
+	        //Deals Cards
 	        player.hit(deck);
 	        player.hit(deck);
 	        dealer.hit(deck);
@@ -15,7 +21,8 @@ public class Main {
 	        boolean standing = false;
 	        
 	        System.out.println("Dealer's hand: " + dealer.getHand() + " = " + dealer.getHand().getTotal());
-
+	        
+	        //Loops until the player is over 21 or stands
 	        while (standing == false && !player.isBust()) {
 	            System.out.println("Your hand: " + player.getHand()
 	                + " = " + player.getHand().getTotal());
@@ -33,6 +40,7 @@ public class Main {
 	        int playerTotal = player.getHand().getTotal();
 	        int dealerTotal = dealer.getHand().getTotal();
 	        
+	        // Checks if player is over 21 if not, dealer draws if under 17
 	        if(player.isBust()) {
 	        	System.out.println("Your hand: " + player.getHand()
                 			+ " = " + player.getHand().getTotal());
@@ -43,7 +51,7 @@ public class Main {
 	        }
 	        
 	        dealerTotal = dealer.getHand().getTotal();
-	        
+	        // checks to see who the winner is
 	        if (dealer.isBust()) {
 		        System.out.println("Dealer's hand: " + dealer.getHand() + " = " + dealer.getHand().getTotal());
 	            System.out.println("Dealer busts! You win!");

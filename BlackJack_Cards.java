@@ -1,3 +1,4 @@
+//Setters and Getters for making cards
 public class BlackJack_Cards {
 	private String suit;
 	private String rank;

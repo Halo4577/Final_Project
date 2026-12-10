@@ -1,3 +1,4 @@
+//creates the player and dealer
 public class BlackJack_Player {
 	private String name;
     private BlackJack_Hand hand = new BlackJack_Hand();
@@ -22,6 +23,7 @@ public class BlackJack_Player {
     public String getName() {
         return name;
     }
+    //Dealer only hits when under 17
     public void dealerTurn(BlackJack_Deck deck) {
     	while(hand.getTotal() < 17) {
     		hit(deck);
